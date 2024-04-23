@@ -14,7 +14,7 @@ When you first install Ubuntu Server, the default user account is called “root
 
 By creating a new user account with sudo privileges, you can limit the amount of damage that could be done in the event of an attack. You can also easily revoke or change the permissions of the new user account without affecting the root account.
 
-[Please see steps on how to create a new user account and grant it sudo privileges](https://docs.google.com/document/d/1UMyzJcLMCb6l7TvhaSL8fSZXn6bWvefsRb8VcR1igbM/edit)
+[Please see steps on how to create a new user account and grant it sudo privileges](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Create-a-new-user-account-and-grant-it-sudo-privileges)
 
 ## 3. Use SSH Keys Authentication
 
