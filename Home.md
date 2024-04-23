@@ -26,7 +26,7 @@ The public key has several copies, one of which remains on the server, while oth
 
 The private key must not be shared with anyone and must be kept secure. When establishing a connection, the server asks for evidence that the user has the private key before allowing privileged access.
 
-[Please see steps on Generate SSH Keys](https://docs.google.com/document/d/1seZisC30VE8KH6ZilVp7FL3k5qnF8nFjipeOVhkk6RY/edit)
+[Please see steps on Generate SSH Keys](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Use-SSH-Keys-Authentication)
 
 ## 4. Disabling password authentication on your server
 
