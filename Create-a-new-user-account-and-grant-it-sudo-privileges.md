@@ -26,7 +26,7 @@ Enter the new value, or press ENTER for the default
     Home Phone [ ]:
     Other [ ]:
 Is the information correct? [Y/n]
-</per>
+</pre>
 
 ### 3. Adding the User to the sudo Group
 
