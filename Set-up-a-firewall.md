@@ -62,7 +62,7 @@ This will create firewall rules that will allow all connections on port 22, whic
 
 However, we can actually write the equivalent rule by specifying the port instead of the service name. For example, this command works the same as the one above:
 
-sudo ufw allow 22
+`sudo ufw allow 22`
 
 If you configured your SSH daemon to use a different port, you will have to specify the appropriate port. For example, if your SSH server is listening on port 2222, you can use this command to allow connections on that port:
 
@@ -70,9 +70,9 @@ If you configured your SSH daemon to use a different port, you will have to spec
 
 Now that your firewall is configured to allow incoming SSH connections, we can enable it.
 
-### 4. Allowing Connections for wordpress
+### 4. Allowing Connections for web app
 
-At this point, you should allow connections for wordpress that your server needs to respond to. 
+At this point, you should allow connections for web app that your server needs to respond to. 
 
 HTTP on port 80, which is what unencrypted web servers use, using:
    
