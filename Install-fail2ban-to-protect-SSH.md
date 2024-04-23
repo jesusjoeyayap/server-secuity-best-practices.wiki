@@ -76,7 +76,7 @@ While you are scrolling through the file, this tutorial will review some options
 . . .
 bantime = 10m
 . . .
-<pre>
+</pre>
 The bantime parameter sets the length of time that a client will be banned when they have failed to authenticate correctly. This is measured in seconds. By default, this is set to 10 minutes.
 `/etc/fail2ban/jail.local`
 <pre>
