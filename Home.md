@@ -45,7 +45,7 @@ A firewall is a security system that monitors and controls incoming and outgoing
 
 Setting up a firewall in Ubuntu is easy with the Uncomplicated Firewall (UFW). UFW is an interface for managing iptables, which is the Linux kernel’s built-in packet filtering framework. To set up a firewall using UFW, you’ll need to install it first. Then, you can configure the firewall by setting up rules for allowing or denying certain types of traffic. Finally, you can enable the firewall so that it starts protecting your server.
 
-[Please see steps on how to set up a firewall](https://docs.google.com/document/d/1FJQDFZB4QYNNaTlNutXwX8yY7Ps6m0FnqCc5URVBU_I/edit)
+[Please see steps on how to set up a firewall](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Set-up-a-firewall)
 
 ## 6. Install fail2ban to protect SSH
 
