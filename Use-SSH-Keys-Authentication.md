@@ -121,14 +121,14 @@ Afterwards, you should be prompted to enter the remote user account password:
 Output
 username@192.168.1.123's password:
 </pre>
-After entering your password, the content of your id_rsa.pub key will be copied to the end of the authorized_keys file of the remote user’s account. Continue on to 3. Authenticating to Your Ubuntu Server Using SSH Keys if this was successful.
+After entering your password, the content of your `id_rsa.pub` key will be copied to the end of the authorized_keys file of the remote user’s account. Continue on to 3. Authenticating to Your Ubuntu Server Using SSH Keys if this was successful.
 Copying the Public Key Manually
 
 If you do not have password-based SSH access to your server available, you will have to complete the above process manually.
 
-We will manually append the content of your id_rsa.pub file to the ~/.ssh/authorized_keys file on your remote machine.
+We will manually append the content of your `id_rsa.pub` file to the `~/.ssh/authorized_keys` file on your remote machine.
 
-To display the content of your id_rsa.pub key, type this into your local computer:
+To display the content of your `id_rsa.pub` key, type this into your local computer:
 
 `cat ~/.ssh/id_rsa.pub`
  
@@ -139,7 +139,7 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCqql6MzstZYh1TmWWv11q5O3pISj2ZFl9HgH1JLknL
 </pre>
 Access your remote host using whichever method you have available.
 
-Once you have access to your account on the remote server, you should make sure the ~/.ssh directory exists. This command will create the directory if necessary, or do nothing if it already exists:
+Once you have access to your account on the remote server, you should make sure the `~/.ssh` directory exists. This command will create the directory if necessary, or do nothing if it already exists:
 
 `mkdir -p ~/.ssh`
 
@@ -147,15 +147,15 @@ Now, you can create or modify the authorized_keys file within this directory. Yo
 
 `echo public_key_string >> ~/.ssh/authorized_keys`
 
-In the above command, substitute the public_key_string with the output from the cat ~/.ssh/id_rsa.pub command that you executed on your local system. It should start with ssh-rsa AAAA....
+In the above command, substitute the public_key_string with the output from the cat `~/.ssh/id_rsa.pub` command that you executed on your local system. It should start with `ssh-rsa AAAA....`
 
-Finally, we’ll ensure that the ~/.ssh directory and authorized_keys file have the appropriate permissions set:
+Finally, we’ll ensure that the `~/.ssh` directory and authorized_keys file have the appropriate permissions set:
 
 `chmod -R go= ~/.ssh`
 
-This recursively removes all “group” and “other” permissions for the ~/.ssh/ directory.
+This recursively removes all “group” and “other” permissions for the `~/.ssh/` directory.
 
-If you’re using the root account to set up keys for a user account, it’s also important that the ~/.ssh directory belongs to the user and not to root:
+If you’re using the root account to set up keys for a user account, it’s also important that the `~/.ssh` directory belongs to the user and not to root:
 
 `chown -R sammy:sammy ~/.ssh`
 
@@ -174,8 +174,8 @@ The basic process is the same:
 If this is your first time connecting to this host (if you used the last method above), you may see something like this:
 <pre>
 Output
-The authenticity of host '203.0.113.1 (203.0.113.1)' can't be established.
-ECDSA key fingerprint is fd:fd:d4:f9:77:fe:73:84:e1:55:00:ad:d6:6d:22:fe.
+The authenticity of host '192.168.1.123 (192.168.1.123)' can't be established.
+ECDSA key fingerprint is fd:fd:d2:f9:17:fe:43:84:e1:45:00:ad:d6:6d:22:fe.
 Are you sure you want to continue connecting (yes/no)? yes
 This means that your local computer does not recognize the remote host. Type “yes” and then press ENTER to continue.
 </pre>
