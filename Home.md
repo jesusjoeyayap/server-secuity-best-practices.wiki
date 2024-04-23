@@ -1,4 +1,4 @@
-**1. Establish and Use a Secure Connection**
+## 1. Establish and Use a Secure Connection
 
 When connecting to a remote server, it is essential to establish a secure channel for communication.
 
@@ -8,7 +8,7 @@ By default, SSH uses port 22. Changing the default port number is an easy way to
 
 [Please see steps on how to change SSH port](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Change-SSH-port)
 
-**2. Create a new user account and grant it sudo privileges**
+## 2. Create a new user account and grant it sudo privileges
 
 When you first install Ubuntu Server, the default user account is called “root”. This account has full access to all system files and settings. However, it’s not recommended to use this account for day-to-day activities because if someone were to gain access to your server, they would have unrestricted access to everything.
 
@@ -16,7 +16,7 @@ By creating a new user account with sudo privileges, you can limit the amount of
 
 [Please see steps on how to create a new user account and grant it sudo privileges](https://docs.google.com/document/d/1UMyzJcLMCb6l7TvhaSL8fSZXn6bWvefsRb8VcR1igbM/edit)
 
-**3. Use SSH Keys Authentication**
+## 3. Use SSH Keys Authentication
 
 Instead of a password, you can authenticate an SSH server using a pair of SSH keys, a better alternative to traditional logins. The keys carry substantially more bits than a password, and current computers cannot easily crack them. For example, the popular RSA 2048-bit encryption is equivalent to a 617-digit password.
 
@@ -28,7 +28,7 @@ The private key must not be shared with anyone and must be kept secure. When est
 
 [Please see steps on Generate SSH Keys](https://docs.google.com/document/d/1seZisC30VE8KH6ZilVp7FL3k5qnF8nFjipeOVhkk6RY/edit)
 
-**4. Disabling password authentication on your server**
+## 4. Disabling password authentication on your server
 
 If you were able to log into your account using SSH without a password, you have successfully configured SSH-key-based authentication to your account. However, your password-based authentication mechanism is still active, meaning that your server is still exposed to brute-force attacks.
 
@@ -39,7 +39,7 @@ Note: If you provided an SSH key when creating your DigitalOcean droplet, passwo
 [Please see steps on how to disabling password authentication on your server](https://docs.google.com/document/d/1J-Gdz380oH6nP0jSprzVoWCTO2fAL5k5fXlpG4KfvDA/edit)
 
 
-**5. Set up a firewall**
+## 5. Set up a firewall
 
 A firewall is a security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules. It helps protect your server from malicious attacks, unauthorized access, and other threats.
 
@@ -47,7 +47,7 @@ Setting up a firewall in Ubuntu is easy with the Uncomplicated Firewall (UFW). U
 
 [Please see steps on how to set up a firewall](https://docs.google.com/document/d/1FJQDFZB4QYNNaTlNutXwX8yY7Ps6m0FnqCc5URVBU_I/edit)
 
-**6. Install fail2ban to protect SSH**
+## 6. Install fail2ban to protect SSH
 
 SSH is the most common way to access a server, and it’s also one of the most vulnerable. Hackers can use brute force attacks to guess passwords and gain access to your system.
 
@@ -55,7 +55,7 @@ Fail2ban is an open source tool that monitors log files for failed login attempt
 
 [Please see steps on how to install fail2ban to protect SSH](https://docs.google.com/document/d/1OcowdbiOwLtENn5PvjJH56gZVSOmDtn-zkmEGalH_hQ/edit)
 
-**7. Close Hidden Open Ports**
+## 7. Close Hidden Open Ports
 
 Open ports may reveal network architecture information while extending attack surfaces. Therefore, ports that aren’t absolutely essential should be closed with haste. The netstat command can be used to determine which ports are listening while also revealing the details of connections that may currently be available.
 
