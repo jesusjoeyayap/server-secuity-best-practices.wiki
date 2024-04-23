@@ -6,7 +6,7 @@ The SSH (Secure Shell) Protocol is the best way to establish a protected connect
 
 By default, SSH uses port 22. Changing the default port number is an easy way to reduce the chances of hackers attacking your server. Therefore, the best practice for SSH is to use a random port number between 1024 and 32,767.
 
-[Please see steps on how to change SSH port](https://docs.google.com/document/d/1kMVZ3UU9X5rqlDjG5HMrZMPXfAtHEOtXK0tDtazWt94/edit)
+[Please see steps on how to change SSH port](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Change-SSH-port)
 
 **2. Create a new user account and grant it sudo privileges**
 
