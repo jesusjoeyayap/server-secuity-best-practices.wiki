@@ -6,9 +6,9 @@
 
 Use the `adduser` command to add a new user to your system:
 
-`adduser guardian`
+`adduser joey`
 
-Be sure to replace guardian with the username that you want to create. You will be prompted to create and verify a password for the user:
+Be sure to replace `joey` with the username that you want to create. You will be prompted to create and verify a password for the user:
 <pre>
 Output
 Enter new UNIX password:
@@ -18,7 +18,7 @@ passwd: password updated successfully
 Next, you’ll be asked to fill in some information about the new user. It is fine to accept the defaults and leave this information blank:
 <pre>
 Output
-Changing the user information for guardian
+Changing the user information for `joey`
 Enter the new value, or press ENTER for the default
     Full Name [ ]:
     Room Number [ ]:
@@ -32,15 +32,15 @@ Is the information correct? [Y/n]
 
 Use the usermod command to add the user to the sudo group:
 
-`usermod -aG sudo guardian`
+`usermod -aG sudo joey`
 
-Again, be sure to replace guardian with the username you just added. By default on Ubuntu, all members of the sudo group have full sudo privileges.
+Again, be sure to replace `joey` with the username you just added. By default on Ubuntu, all members of the sudo group have full sudo privileges.
 
 ### 4. Testing sudo Access
 
 To test that the new sudo permissions are working, first use the su command to switch to the new user account:
 
-`su - guardian`
+`su - joey`
 
 As the new user, verify that you can use sudo by prepending sudo to the command that you want to run with superuser privileges:
 
@@ -53,7 +53,7 @@ For example, you can list the contents of the /root directory, which is normally
 The first time you use sudo in a session, you will be prompted for the password of that user’s account. Enter the password to proceed:
 <pre>
 Output:
-[sudo] password for guardian:
+[sudo] password for joey:
 </pre>
 Note: This is not asking for the root password! Enter the password of the sudo-enabled user you just created.
 
