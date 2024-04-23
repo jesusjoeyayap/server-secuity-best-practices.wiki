@@ -36,7 +36,7 @@ Before completing the steps in this section, make sure that you either have SSH-
 
 Note: If you provided an SSH key when creating your DigitalOcean droplet, password authentication may have been automatically disabled. You can still verify this by reading on.
 
-[Please see steps on how to disabling password authentication on your server](https://docs.google.com/document/d/1J-Gdz380oH6nP0jSprzVoWCTO2fAL5k5fXlpG4KfvDA/edit)
+[Please see steps on how to disabling password authentication on your server](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Disabling-Password-Authentication-on-Your-Server)
 
 
 ## 5. Set up a firewall
