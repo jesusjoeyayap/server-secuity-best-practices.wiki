@@ -78,16 +78,16 @@ Next, the utility will scan your local account for the id_rsa.pub key that we cr
 Output
 /usr/bin/ssh-copy-id: INFO: attempting to log in with the new key(s), to filter out any that are already installed
 /usr/bin/ssh-copy-id: INFO: 1 key(s) remain to be installed -- if you are prompted now it is to install the new keys
-username@203.0.113.1's password:
+username@192.168.1.123's password:
 </pre>
-Type in the password (your typing will not be displayed, for security purposes) and press ENTER. The utility will connect to the account on the remote host using the password you provided. It will then copy the contents of your ~/.ssh/id_rsa.pub key into a file in the remote account’s home ~/.ssh directory called authorized_keys.
+Type in the password (your typing will not be displayed, for security purposes) and press ENTER. The utility will connect to the account on the remote host using the password you provided. It will then copy the contents of your `~/.ssh/id_rsa.pub` key into a file in the remote account’s home `~/.ssh` directory called authorized_keys.
 
 You should see the following output:
 <pre>
 Output
 Number of key(s) added: 1
 
-Now try logging into the machine, with:   "ssh 'username@203.0.113.1'"
+Now try logging into the machine, with:   "ssh 'username@192.168.1.123'"
 and check to make sure that only the key(s) you wanted were added.
 </pre>
 At this point, your id_rsa.pub key has been uploaded to the remote account. You can continue on to 3. Authenticating to Your Ubuntu Server Using SSH Keys.
@@ -110,8 +110,8 @@ cat ~/.ssh/id_rsa.pub | ssh username@remote_host "mkdir -p ~/.ssh && touch ~/.ss
 You may see the following message:
 <pre>
 Output
-The authenticity of host '203.0.113.1 (203.0.113.1)' can't be established.
-ECDSA key fingerprint is fd:fd:d4:f9:77:fe:73:84:e1:55:00:ad:d6:6d:22:fe.
+The authenticity of host '192.168.1.123 (192.168.1.123)' can't be established.
+ECDSA key fingerprint is fd:fd:d2:f9:73:fe:53:84:e1:55:00:ad:d6:6d:21:fe.
 Are you sure you want to continue connecting (yes/no)? yes
 </pre>
 This means that your local computer does not recognize the remote host. This will happen the first time you connect to a new host. Type yes and press ENTER to continue.
@@ -143,7 +143,7 @@ Once you have access to your account on the remote server, you should make sure 
 
 `mkdir -p ~/.ssh`
 
-Now, you can create or modify the authorized_keys file within this directory. You can add the contents of your id_rsa.pub file to the end of the authorized_keys file, creating it if necessary, using this command:
+Now, you can create or modify the authorized_keys file within this directory. You can add the contents of your `id_rsa.pub` file to the end of the authorized_keys file, creating it if necessary, using this command:
 
 `echo public_key_string >> ~/.ssh/authorized_keys`
 
@@ -175,7 +175,7 @@ If this is your first time connecting to this host (if you used the last method 
 <pre>
 Output
 The authenticity of host '192.168.1.123 (192.168.1.123)' can't be established.
-ECDSA key fingerprint is fd:fd:d2:f9:17:fe:43:84:e1:45:00:ad:d6:6d:22:fe.
+ECDSA key fingerprint is fd:fd:d2:f9:73:fe:53:84:e1:55:00:ad:d6:6d:21:fe.
 Are you sure you want to continue connecting (yes/no)? yes
 This means that your local computer does not recognize the remote host. Type “yes” and then press ENTER to continue.
 </pre>
