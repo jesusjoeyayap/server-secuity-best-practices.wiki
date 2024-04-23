@@ -4,13 +4,13 @@ When connecting to a remote server, it is essential to establish a secure channe
 
 The SSH (Secure Shell) Protocol is the best way to establish a protected connection. Unlike the previously used Telnet, SSH access encrypts all data transmitted in the exchange. To gain remote access using the SSH protocol, you must install the SSH Daemon and an SSH Client to issue commands and manage servers.
 
-By default, SSH uses port 22. Changing the default port number is an easy way to reduce the chances of hackers attacking your server. Therefore, the best practice for SSH is to use a random port number between 1024 and 32,767.
+By default, SSH uses port `22`. Changing the default port number is an easy way to reduce the chances of hackers attacking your server. Therefore, the best practice for SSH is to use a random port number between `1024` and `32,767`.
 
 [Please see steps on how to change SSH port](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Change-SSH-port)
 
 ## 2. Create a new user account and grant it sudo privileges
 
-When you first install Ubuntu Server, the default user account is called “root”. This account has full access to all system files and settings. However, it’s not recommended to use this account for day-to-day activities because if someone were to gain access to your server, they would have unrestricted access to everything.
+When you first install Ubuntu Server, the default user account is called `root`. This account has full access to all system files and settings. However, it’s not recommended to use this account for day-to-day activities because if someone were to gain access to your server, they would have unrestricted access to everything.
 
 By creating a new user account with sudo privileges, you can limit the amount of damage that could be done in the event of an attack. You can also easily revoke or change the permissions of the new user account without affecting the root account.
 
