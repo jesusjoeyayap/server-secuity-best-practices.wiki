@@ -53,7 +53,7 @@ SSH is the most common way to access a server, and it’s also one of the most v
 
 Fail2ban is an open source tool that monitors log files for failed login attempts and then blocks the IP address associated with those attempts. This helps protect your server from malicious actors who are trying to gain unauthorized access. It’s easy to install and configure, so there’s no excuse not to have it running on your Ubuntu server.
 
-[Please see steps on how to install fail2ban to protect SSH](https://docs.google.com/document/d/1OcowdbiOwLtENn5PvjJH56gZVSOmDtn-zkmEGalH_hQ/edit)
+[Please see steps on how to install fail2ban to protect SSH](https://github.com/jesusjoeyayap/server-secuity-best-practices/wiki/Install-fail2ban-to-protect-SSH)
 
 ## 7. Close Hidden Open Ports
 
