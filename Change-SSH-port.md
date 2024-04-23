@@ -9,9 +9,17 @@
 ### 3. Remove the comment hash (#) in the # Port 22 line and then replace the 22 value with your desired port value. In the following example, the Port line is uncommented and the 22 value is replaced with 1988. This makes the Droplet only accessible via SSH using port 1988.
 
 <pre>
+# The strategy used for options in the default sshd_config shipped with
+# OpenSSH is to specify options with their default value where
+# possible, but leave them commented.  Uncommented options override the
+# default value.
+
 Include /etc/ssh/sshd_config.d/*.conf
 
 Port 1988
+#AddressFamily any
+#ListenAddress 0.0.0.0
+#ListenAddress ::
 </pre>
 
 ### 4. Configure Firewall Rules for the Custom SSH Port. Update the firewall rules to allow inbound connections on the custom SSH port. First, delete the previous SSH rule:
